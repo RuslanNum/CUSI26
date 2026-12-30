@@ -56,7 +56,7 @@ Pro rychlou orientaci nového člena týmu:
 
 1. **Zdrojový kód a dokumentace:** vše se nachází v hlavním repozitáři [`RuslanNum/CUSI26`](https://github.com/RuslanNum/CUSI26).
 
-2. **Struktura dokumentace:** dílčí výstupy jsou uloženy v repozitáři ve složce `docs/` (`lab2.md`, `lab3.md`, tato zpráva `semestralni_prace_fixed.md`).
+2. **Struktura dokumentace:** dílčí výstupy jsou uloženy v repozitáři ve složce `docs/` (`lab2.md`, `lab3.md`, tato zpráva `semestralni_prace.md`).
 
 3. **Správa práce:** aktuální úkoly, priority a časový plán jsou na tabuli [`AutoPoint – LAB2/LAB3`](https://github.com/users/RuslanNum/projects/3).
 
